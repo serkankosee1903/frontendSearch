@@ -4,11 +4,11 @@
     "company": "Alyo Bilisim A.S.",
     "logo": "💼",
     "title": "Frontend Developer",
-    "url": "https://tr.linkedin.com/jobs/view/frontend-developer-at-alyo-bilisim-a-s-4495823292?position=7&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=pfJYkcJ7LHE9UPYq3NWkuQ%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/frontend-developer-at-alyo-bilisim-a-s-4495823292?position=2&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=eJyCPrb0%2F1yrkgpu0QvYmg%3D%3D",
     "location": "Ankara, Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.689350+00:00",
+    "scraped_at": "2026-12-23T14:29:31.934108+00:00",
     "source": "linkedin"
   },
   {
@@ -16,35 +16,11 @@
     "company": "Amaris Consulting | Part of Mantu",
     "logo": "💼",
     "title": "Fullstack Developer (Java & Vue)",
-    "url": "https://tr.linkedin.com/jobs/view/fullstack-developer-java-vue-at-amaris-consulting-part-of-mantu-4494182672?position=2&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=MHiyP61XJfjWF%2B%2FA%2FiaXzw%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/fullstack-developer-java-vue-at-amaris-consulting-part-of-mantu-4494182672?position=50&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=IRsvQ2hYtKgVfRKJlDgAWA%3D%3D",
     "location": "İstanbul",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.688639+00:00",
-    "source": "linkedin"
-  },
-  {
-    "id": "c2c207ac",
-    "company": "BairesDev",
-    "logo": "💼",
-    "title": "Full Stack Engineer (React & Python) - Remote Work | REF#313954",
-    "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313954-at-bairesdev-4505499117?position=5&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=OAD1AqBO4AFrS3IwXmxfhQ%3D%3D",
-    "location": "Türkiye",
-    "department": "Engineering",
-    "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.689091+00:00",
-    "source": "linkedin"
-  },
-  {
-    "id": "46d25a1c",
-    "company": "BairesDev",
-    "logo": "💼",
-    "title": "Senior Full Stack Engineer (React & Python) - Remote Work | REF#313893",
-    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-ref%23313893-at-bairesdev-4505489694?position=6&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=uUba0khIKpkBj%2FuKMvMkzw%3D%3D",
-    "location": "Türkiye",
-    "department": "Engineering",
-    "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.689230+00:00",
+    "scraped_at": "2026-12-23T14:29:31.941148+00:00",
     "source": "linkedin"
   },
   {
@@ -52,11 +28,23 @@
     "company": "BairesDev",
     "logo": "💼",
     "title": "Senior Full Stack Engineer (React & Python) - Remote Work | REF#313842",
-    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-ref%23313842-at-bairesdev-4505603056?position=53&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=Org9hGKzuQzQ%2FLP%2Fx%2B%2BSvA%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-ref%23313842-at-bairesdev-4505603056?position=7&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=TABvBhkvMokWudcl5FRhfg%3D%3D",
     "location": "Ankara",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.694738+00:00",
+    "scraped_at": "2026-12-23T14:29:31.935630+00:00",
+    "source": "linkedin"
+  },
+  {
+    "id": "46d25a1c",
+    "company": "BairesDev",
+    "logo": "💼",
+    "title": "Senior Full Stack Engineer (React & Python) - Remote Work | REF#313893",
+    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-ref%23313893-at-bairesdev-4505489694?position=8&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=otQdfUznPIEHLYcl0%2Fo1dA%3D%3D",
+    "location": "Türkiye",
+    "department": "Engineering",
+    "tags": [],
+    "scraped_at": "2026-12-23T14:29:31.935779+00:00",
     "source": "linkedin"
   },
   {
@@ -64,11 +52,23 @@
     "company": "BairesDev",
     "logo": "💼",
     "title": "Full Stack Engineer (React & Python) - Remote Work | REF#313903",
-    "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313903-at-bairesdev-4505603068?position=54&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=zzeMSq65RDy6I1DHg%2F%2F0VA%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313903-at-bairesdev-4505603068?position=4&pageNum=0&refId=VLn%2BX9BB9ugeONWRsuzSlQ%3D%3D&trackingId=VaX84z6%2BDwoiod5aNX7%2Bwg%3D%3D",
     "location": "Ankara",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.694860+00:00",
+    "scraped_at": "2026-12-23T14:29:34.811964+00:00",
+    "source": "linkedin"
+  },
+  {
+    "id": "c2c207ac",
+    "company": "BairesDev",
+    "logo": "💼",
+    "title": "Full Stack Engineer (React & Python) - Remote Work | REF#313954",
+    "url": "https://tr.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-ref%23313954-at-bairesdev-4505499117?position=3&pageNum=0&refId=CX4hLUZi7k98JGJd7K7ilw%3D%3D&trackingId=z9%2FUBkkDxDYKuzWaUcS8kw%3D%3D",
+    "location": "Türkiye",
+    "department": "Engineering",
+    "tags": [],
+    "scraped_at": "2026-12-23T14:29:37.488428+00:00",
     "source": "linkedin"
   },
   {
@@ -76,11 +76,11 @@
     "company": "Canonical",
     "logo": "💼",
     "title": "Senior Web Engineer",
-    "url": "https://tr.linkedin.com/jobs/view/senior-web-engineer-at-canonical-4489478404?position=57&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=MoSqvha7f2cSuhcQpO%2FVcQ%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-web-engineer-at-canonical-4489478404?position=35&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=kTrht9BraaAMmbEAGxzYZg%3D%3D",
     "location": "Greater Istanbul",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.695204+00:00",
+    "scraped_at": "2026-12-23T14:29:31.939282+00:00",
     "source": "linkedin"
   },
   {
@@ -88,11 +88,11 @@
     "company": "Innovance Consultancy",
     "logo": "💼",
     "title": "Full Stack Developer(Java, React)",
-    "url": "https://tr.linkedin.com/jobs/view/full-stack-developer-java-react-at-%C4%B1nnovance-consultancy-4486589331?position=26&pageNum=0&refId=GS5ri8%2FlY7FoBl4k6GL1Pw%3D%3D&trackingId=QRu5pvy%2BzibaDvLqpZtfJw%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/full-stack-developer-java-react-at-%C4%B1nnovance-consultancy-4486589331?position=21&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=J6YS%2BSBr8esuFNJBji2q0A%3D%3D",
     "location": "İstanbul, Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:21.747820+00:00",
+    "scraped_at": "2026-12-23T14:29:31.937447+00:00",
     "source": "linkedin"
   },
   {
@@ -100,11 +100,11 @@
     "company": "Jotform",
     "logo": "💼",
     "title": "Senior Frontend Developer",
-    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-at-jotform-4328008446?position=10&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=Rm2scw%2B2KBK7iwKm%2FURgbg%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-at-jotform-4328008446?position=1&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=EuRCVCHqk9YnKlbPNL7wtA%3D%3D",
     "location": "Ankara, Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.689722+00:00",
+    "scraped_at": "2026-12-23T14:29:31.933896+00:00",
     "source": "linkedin"
   },
   {
@@ -112,11 +112,11 @@
     "company": "Kake",
     "logo": "💼",
     "title": "Senior Full Stack Engineer (Node/React) - Remote",
-    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4502890977?position=44&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=Ll%2FpVXisfYVdzJ%2F5nxtD4A%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4502890977?position=26&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=7ThPkOjN3cLWdUoBU%2BlrIQ%3D%3D",
     "location": "İstanbul, Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.693663+00:00",
+    "scraped_at": "2026-12-23T14:29:31.938101+00:00",
     "source": "linkedin"
   },
   {
@@ -124,11 +124,11 @@
     "company": "Migros Ticaret",
     "logo": "💼",
     "title": "Associate Frontend Developer",
-    "url": "https://tr.linkedin.com/jobs/view/associate-frontend-developer-at-migros-ticaret-4481855781?position=13&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=vfMb1dGAhMzOoAkmhlM3hg%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/associate-frontend-developer-at-migros-ticaret-4481855781?position=3&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=QxpTIVQ8qjieOAHV54kYPw%3D%3D",
     "location": "Ataşehir",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.690084+00:00",
+    "scraped_at": "2026-12-23T14:29:31.934259+00:00",
     "source": "linkedin"
   },
   {
@@ -136,11 +136,11 @@
     "company": "Proxify",
     "logo": "💼",
     "title": "Senior Frontend Developer (Angular.js/React.js)",
-    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-angular-js-react-js-at-proxify-4304687757?position=55&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=zHqjrAWIz6pfpyPem182yQ%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-angular-js-react-js-at-proxify-4304687757?position=4&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=BCGMSckZe%2FPNk1KYClT7pg%3D%3D",
     "location": "Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.694975+00:00",
+    "scraped_at": "2026-12-23T14:29:31.934402+00:00",
     "source": "linkedin"
   },
   {
@@ -148,11 +148,35 @@
     "company": "Proxify",
     "logo": "💼",
     "title": "Senior Frontend Developer (React.js+Next.js)",
-    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-react-js%2Bnext-js-at-proxify-4304675928?position=3&pageNum=0&refId=GS5ri8%2FlY7FoBl4k6GL1Pw%3D%3D&trackingId=3wh83MAsVBoaat2pJTkkhg%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-react-js%2Bnext-js-at-proxify-4304675928?position=5&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=psbk%2BLPHHHClkPXKHTVSHA%3D%3D",
     "location": "Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:21.745299+00:00",
+    "scraped_at": "2026-12-23T14:29:31.934537+00:00",
+    "source": "linkedin"
+  },
+  {
+    "id": "57fc1846",
+    "company": "Proxify",
+    "logo": "💼",
+    "title": "Senior Next.js Developer",
+    "url": "https://tr.linkedin.com/jobs/view/senior-next-js-developer-at-proxify-4288906564?position=5&pageNum=0&refId=VLn%2BX9BB9ugeONWRsuzSlQ%3D%3D&trackingId=UbEO51PMN7Vw%2BigUsfHDdQ%3D%3D",
+    "location": "Türkiye",
+    "department": "Engineering",
+    "tags": [],
+    "scraped_at": "2026-12-23T14:29:34.812108+00:00",
+    "source": "linkedin"
+  },
+  {
+    "id": "f4acc6c6",
+    "company": "Proxify",
+    "logo": "💼",
+    "title": "Senior MERN Developer (React.js + Node.js)",
+    "url": "https://tr.linkedin.com/jobs/view/senior-mern-developer-react-js-%2B-node-js-at-proxify-4450251183?position=53&pageNum=0&refId=XrcpIJ56xN%2FvCyBQ8ZpotA%3D%3D&trackingId=vyY5nJLDlAxlju7I%2B2S%2BJA%3D%3D",
+    "location": "Türkiye",
+    "department": "Engineering",
+    "tags": [],
+    "scraped_at": "2026-12-23T14:29:40.367248+00:00",
     "source": "linkedin"
   },
   {
@@ -160,11 +184,11 @@
     "company": "SmartChoice International Limited",
     "logo": "💼",
     "title": "Senior Product Engineer (AWS, Node.js, TypeScript)",
-    "url": "https://tr.linkedin.com/jobs/view/senior-product-engineer-aws-node-js-typescript-at-smartchoice-%C4%B1nternational-limited-4497990501?position=48&pageNum=0&refId=GS5ri8%2FlY7FoBl4k6GL1Pw%3D%3D&trackingId=uf0TzHNPtVon1UEyFLjqPA%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/senior-product-engineer-aws-node-js-typescript-at-smartchoice-%C4%B1nternational-limited-4497990501?position=59&pageNum=0&refId=VLn%2BX9BB9ugeONWRsuzSlQ%3D%3D&trackingId=4NqWznRb4mptMG%2BEjDGB8A%3D%3D",
     "location": "Türkiye",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:21.750168+00:00",
+    "scraped_at": "2026-12-23T14:29:34.818131+00:00",
     "source": "linkedin"
   },
   {
@@ -172,23 +196,11 @@
     "company": "Turkcell Global Bilgi",
     "logo": "💼",
     "title": "React Native Developer",
-    "url": "https://tr.linkedin.com/jobs/view/react-native-developer-at-turkcell-global-bilgi-4503161662?position=18&pageNum=0&refId=GS5ri8%2FlY7FoBl4k6GL1Pw%3D%3D&trackingId=OPLLryT29ovcsHtru%2Fokpw%3D%3D",
+    "url": "https://tr.linkedin.com/jobs/view/react-native-developer-at-turkcell-global-bilgi-4503161662?position=9&pageNum=0&refId=YB6SsTkuWQwCxVA8cKN36Q%3D%3D&trackingId=G6cznRoopS4XUmxJZLnlwQ%3D%3D",
     "location": "Gebze",
     "department": "Engineering",
     "tags": [],
-    "scraped_at": "2026-12-23T06:43:21.746905+00:00",
-    "source": "linkedin"
-  },
-  {
-    "id": "0d786725",
-    "company": "finbyte",
-    "logo": "💼",
-    "title": "Senior Web Frontend Engineer (6-month fixed-term)",
-    "url": "https://tr.linkedin.com/jobs/view/senior-web-frontend-engineer-6-month-fixed-term-at-finbyte-4492619173?position=26&pageNum=0&refId=zuIFs9saHKgLA%2Bq51su0kg%3D%3D&trackingId=8RnkoQjO4BrsoLbk0Jewkg%3D%3D",
-    "location": "Türkiye",
-    "department": "Engineering",
-    "tags": [],
-    "scraped_at": "2026-12-23T06:43:15.691558+00:00",
+    "scraped_at": "2026-12-23T14:29:31.935923+00:00",
     "source": "linkedin"
   }
 ]
